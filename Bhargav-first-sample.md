@@ -1,4 +1,4 @@
-![This is Image](https://github.com/bhargavthati/user-assistance-bhargav/blob/main/IMG_3261.PNG)
+
 # Title of Bhargav page
 
 ## subtitle
@@ -14,3 +14,7 @@ Subject of the title
  | col1txt | col2txt | col3txt |
 --- | --- | --- 
 | run1 | run2 | run3 |
+
+![This is Image](https://github.com/bhargavthati/user-assistance-bhargav/blob/main/IMG_3261.PNG)
+
+[bhargavthati2222@gmail.com](mailto:bhargavthati2222@gmail.com)
